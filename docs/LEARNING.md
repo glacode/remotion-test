@@ -57,6 +57,21 @@ This document tracks concepts learned, animations built, and ideas for future ex
 - [ ] Exporting MP4/GIF previews for this README
 - [ ] Codec and quality settings
 
+## Backlog
+
+### GitHub Actions rendering
+
+- [ ] Add a manual `workflow_dispatch` render workflow running on `ubuntu-24.04`.
+- [ ] Render `HelloWorld` to GIF with `npx remotion render HelloWorld out/HelloWorld.gif --codec=gif` and upload it as a workflow artifact.
+- [ ] Download the GIF, commit it as `docs/demo.gif`, and embed it in the README.
+- [ ] Optional: render an MP4 and publish it as a GitHub Release asset.
+
+### Short-video pipeline for LinkedIn
+
+- [ ] Reuse the GitHub Actions render workflow as a pipeline for producing short videos to accompany LinkedIn posts.
+- [ ] Add short-video compositions (e.g. vertical and square formats) with documented render presets.
+- [ ] Decide delivery for each video: workflow artifact download or GitHub Release asset.
+
 ## Build log
 
 ### 1. HelloWorld — starter animation
